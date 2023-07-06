@@ -86,7 +86,7 @@ Beyond Brainfuck is created by McBrincie212(me). With the purpose of extending B
 | * | Mathematical Multiplication | (WIP) |
 | ÷ | Mathematical Division | (WIP) |
 | ⊹ | Mathematical Absolute | (WIP) |
-| ^ | Mathematical Power | (WIP) |
+| ^ | Mathematical n'Power | (WIP) |
 | √ | Mathematical n'root | (WIP) |
 | % | Mathematical Modulo | (WIP) |
 | ㏒ | Mathematical Natural Logarithm | (WIP) |
