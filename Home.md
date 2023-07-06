@@ -55,6 +55,7 @@ Beyond Brainfuck is created by McBrincie212(me). With the purpose of extending B
 | ,      | Input Character(s)       | (WIP)   |
 | [      | Conditional Loop Opening       | (WIP)   |
 | [      | Conditional Loop Closing       | (WIP)   |
+| //      | Comment       | (WIP)   |
 | ↥ | Memory Endup Position | (WIP) |
 | ↧ | Memory Startup Position | (WIP) |
 | º | ASCII Number Print | (WIP) |
@@ -65,3 +66,39 @@ Beyond Brainfuck is created by McBrincie212(me). With the purpose of extending B
 | »     | Right Variable Cursor Arrow       | (WIP)   |
 | «     | Left Variable Cursor Arrow       | (WIP)   |
 | ◊ | Variable Endup | (WIP) |
+| ⥲ | Right Variable Cursor Move By Memory Cell | (WIP) |
+| ⥳ | Left Variable Cursor Move By Memory Cell | (WIP) |
+| ↝ | Right Memory Cursor Move By Variable Cell | (WIP) |
+| ↜ | Left Memory Cursor Move By Variable Cell | (WIP) |
+| Δ | Break Current Loop | (WIP) |
+| ∇ | Continue Current Loop | (WIP) |
+| ¿ | Condition +1 Startup | (WIP) |
+| ⸮ | Condition +2 Startup | (WIP) |
+| ⸘ | Condition +3 Startup | (WIP) |
+| ⁈ | Condition +4 Startup | (WIP) |
+| ? | Condition +1 Endup | (WIP) |
+| ⁇ | Condition +2 Endup | (WIP) |
+| ‽ | Condition +3 Endup | (WIP) |
+| ! | NOT gate | (WIP) |
+| O | Portal Opening | (WIP) |
+| ø | Portal Teleportation | (WIP) |
+| ~ | Swap Cells | (WIP) |
+| * | Mathematical Multiplication | (WIP) |
+| ÷ | Mathematical Division | (WIP) |
+| ⊹ | Mathematical Absolute | (WIP) |
+| ^ | Mathematical Power | (WIP) |
+| √ | Mathematical n'root | (WIP) |
+| % | Mathematical Modulo | (WIP) |
+| ㏒ | Mathematical Natural Logarithm | (WIP) |
+| { | Function Definition Opening | (WIP) |
+| } | Function Definition Closing | (WIP) |
+| • | Function Call | (WIP) |
+| ¢ | Function Removal | (WIP) |
+| ® | Function Return | (WIP) |
+| ≥ | Right Function Cursor Arrow | (WIP) |
+| ≤ | Left Function Cursor Arrow | (WIP) |
+| £ | Preposition | (WIP) |
+| & | Shell Recording | (WIP) |
+| $ | Shell Execution | (WIP) |
+| § | Memory Cell Set | (WIP) |
+| \ | Backslash | (WIP) |
