@@ -54,7 +54,7 @@ Beyond Brainfuck is created by McBrincie212(me). With the purpose of extending B
 | .      | Print Character | (WIP)   |
 | ,      | Input Character(s)       | (WIP)   |
 | [      | Conditional Loop Opening       | (WIP)   |
-| [      | Conditional Loop Closing       | (WIP)   |
+| ]      | Conditional Loop Closing       | (WIP)   |
 | //      | Comment       | (WIP)   |
 | ↥ | Memory Endup Position | (WIP) |
 | ↧ | Memory Startup Position | (WIP) |
@@ -102,3 +102,7 @@ Beyond Brainfuck is created by McBrincie212(me). With the purpose of extending B
 | $ | Shell Execution | (WIP) |
 | § | Memory Cell Set | (WIP) |
 | \ | Backslash | (WIP) |
+| ( | Argument Selector Opening | (WIP) |
+| ) | Argument Selector Closing | (WIP) |
+| ¶ | Argument Selector | (WIP) |
+| ¬ | Argument Transfer | (WIP) |
